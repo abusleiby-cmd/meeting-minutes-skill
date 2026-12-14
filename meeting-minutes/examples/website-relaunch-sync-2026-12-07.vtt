@@ -1,0 +1,325 @@
+WEBVTT
+
+1
+00:00:03.026 --> 00:00:03.767
+Nadia Saleh: Hi everyone.
+
+2
+00:00:03.904 --> 00:00:05.385
+Nadia Saleh: Can you hear me?
+
+3
+00:00:05.449 --> 00:00:08.412
+Nadia Saleh: I think my mic was acting up earlier.
+
+4
+00:00:09.086 --> 00:00:10.938
+Yousef Amr: Yep, we can hear you.
+
+5
+00:00:12.006 --> 00:00:12.746
+Dana Issa: All good.
+
+6
+00:00:13.447 --> 00:00:14.558
+iPhone: Hi, it's Tariq.
+
+7
+00:00:14.818 --> 00:00:17.781
+iPhone: I'm on my phone, I'm on the bus,
+
+8
+00:00:18.049 --> 00:00:19.901
+iPhone: so sorry about the noise.
+
+9
+00:00:20.985 --> 00:00:22.096
+Nadia Saleh: No worries, Tariq.
+
+10
+00:00:22.207 --> 00:00:26.281
+Nadia Saleh: Okay, so three things today: the launch date, the content migration,
+
+11
+00:00:26.404 --> 00:00:27.885
+Nadia Saleh: and the analytics setup.
+
+12
+00:00:28.050 --> 00:00:30.272
+Nadia Saleh: Let's start with the launch date.
+
+13
+00:00:30.362 --> 00:00:32.954
+Nadia Saleh: We'd pencilled in the fourteenth of January.
+
+14
+00:00:33.116 --> 00:00:34.597
+Nadia Saleh: Yousef, where are we?
+
+15
+00:00:36.464 --> 00:00:38.315
+Yousef Amr: Honestly, I'm a bit worried.
+
+16
+00:00:38.609 --> 00:00:43.053
+Yousef Amr: Development is basically done, but we've only had one round of testing,
+
+17
+00:00:43.240 --> 00:00:46.203
+Yousef Amr: and the booking form still fails on Safari.
+
+18
+00:00:48.069 --> 00:00:49.921
+Dana Issa: The design side is finished.
+
+19
+00:00:50.048 --> 00:00:53.011
+Dana Issa: All the templates were signed off last week.
+
+20
+00:00:53.652 --> 00:00:54.022
+Nadia Saleh: Okay.
+
+21
+00:00:54.168 --> 00:00:56.390
+Nadia Saleh: So what would you need, Yousef?
+
+22
+00:00:57.712 --> 00:00:59.934
+Yousef Amr: Two more weeks of testing, ideally.
+
+23
+00:01:00.035 --> 00:01:04.479
+Yousef Amr: Maybe we could do a soft launch on the fourteenth to staff
+
+24
+00:01:04.655 --> 00:01:07.248
+Yousef Amr: only and go public a week later.
+
+25
+00:01:08.143 --> 00:01:09.254
+Nadia Saleh: I like that.
+
+26
+00:01:09.326 --> 00:01:10.808
+Nadia Saleh: Dana, Tariq, any objections?
+
+27
+00:01:11.512 --> 00:01:12.993
+Dana Issa: No, that makes sense.
+
+28
+00:01:13.944 --> 00:01:18.018
+iPhone: Works for me, as long as the press release can move.
+
+29
+00:01:19.388 --> 00:01:21.610
+Nadia Saleh: Okay, so let's go with that.
+
+30
+00:01:21.792 --> 00:01:25.126
+Nadia Saleh: Soft launch to staff on the fourteenth of January,
+
+31
+00:01:25.363 --> 00:01:27.215
+Nadia Saleh: public launch on the twenty-first.
+
+32
+00:01:28.860 --> 00:01:32.194
+iPhone: I'll move the press release to the twenty-first then.
+
+33
+00:01:33.470 --> 00:01:34.211
+Nadia Saleh: Thanks, Tariq.
+
+34
+00:01:34.342 --> 00:01:38.046
+Nadia Saleh: Yousef, the Safari bug, when can we have that fixed?
+
+35
+00:01:39.036 --> 00:01:41.258
+Yousef Amr: I'll have it fixed by Wednesday.
+
+36
+00:01:42.826 --> 00:01:43.196
+Nadia Saleh: Great.
+
+37
+00:01:43.257 --> 00:01:45.109
+Nadia Saleh: Second item, the content migration.
+
+38
+00:01:45.368 --> 00:01:45.738
+Nadia Saleh: Tariq?
+
+39
+00:01:47.327 --> 00:01:51.771
+iPhone: So we've moved about seventy percent of pages into the new see
+
+40
+00:01:52.004 --> 00:01:52.745
+iPhone: a mess.
+
+41
+00:01:52.998 --> 00:01:57.443
+iPhone: The remaining thirty percent are mostly old news items and the staff
+
+42
+00:01:57.528 --> 00:01:57.898
+iPhone: directory.
+
+43
+00:01:59.235 --> 00:02:02.197
+Dana Issa: Do we even need the old news items?
+
+44
+00:02:02.456 --> 00:02:05.049
+Dana Issa: Some of them are from twenty fifteen.
+
+45
+00:02:06.874 --> 00:02:08.356
+iPhone: That's a good question.
+
+46
+00:02:08.552 --> 00:02:12.996
+iPhone: I think anything older than three years could be archived rather than
+
+47
+00:02:13.269 --> 00:02:13.640
+iPhone: migrated.
+
+48
+00:02:15.262 --> 00:02:19.706
+Nadia Saleh: I'd rather not decide that today without checking with the comms director.
+
+49
+00:02:19.814 --> 00:02:24.258
+Nadia Saleh: Some of the old news is about funding announcements that partners link
+
+50
+00:02:24.316 --> 00:02:24.686
+Nadia Saleh: to.
+
+51
+00:02:24.770 --> 00:02:28.844
+Nadia Saleh: Tariq, could you draft a list of what would be archived,
+
+52
+00:02:28.984 --> 00:02:31.206
+Nadia Saleh: and I'll take it to her?
+
+53
+00:02:32.869 --> 00:02:33.239
+iPhone: Sure.
+
+54
+00:02:33.429 --> 00:02:37.503
+iPhone: I'll get you a list by the end of next week.
+
+55
+00:02:39.024 --> 00:02:39.394
+Nadia Saleh: Perfect.
+
+56
+00:02:39.615 --> 00:02:43.318
+Nadia Saleh: Also, someone needs to update the privacy page before launch.
+
+57
+00:02:43.491 --> 00:02:46.083
+Nadia Saleh: It still mentions the old cookie banner.
+
+58
+00:02:47.671 --> 00:02:48.412
+Yousef Amr: Hmm, yeah.
+
+59
+00:02:49.803 --> 00:02:52.025
+Nadia Saleh: Okay, let's come back to that.
+
+60
+00:02:52.209 --> 00:02:53.320
+Nadia Saleh: Third item, analytics.
+
+61
+00:02:53.535 --> 00:02:53.905
+Nadia Saleh: Dana?
+
+62
+00:02:55.429 --> 00:02:58.392
+Dana Issa: So I've set up the new analytics dashboard.
+
+63
+00:02:58.505 --> 00:03:02.950
+Dana Issa: The good news is the page speed score on the new site
+
+64
+00:03:03.018 --> 00:03:06.352
+Dana Issa: is eighty-eight, compared with sixty-two on the old one.
+
+65
+00:03:07.916 --> 00:03:09.768
+Yousef Amr: That's mostly the image compression.
+
+66
+00:03:11.331 --> 00:03:15.776
+Dana Issa: One thing we need to decide is whether we keep the old
+
+67
+00:03:16.070 --> 00:03:17.551
+Dana Issa: analytics running in parallel.
+
+68
+00:03:17.725 --> 00:03:21.428
+Dana Issa: I'd suggest three months in parallel so we can compare.
+
+69
+00:03:22.697 --> 00:03:24.549
+Nadia Saleh: What's the cost of that?
+
+70
+00:03:26.267 --> 00:03:29.600
+Dana Issa: Nothing extra, it's within the current licence until March.
+
+71
+00:03:31.140 --> 00:03:32.621
+Nadia Saleh: Then let's do it.
+
+72
+00:03:32.691 --> 00:03:35.283
+Nadia Saleh: Run both until the end of March.
+
+73
+00:03:36.200 --> 00:03:37.311
+Yousef Amr: Fine by me.
+
+74
+00:03:38.443 --> 00:03:39.554
+Nadia Saleh: Okay, anything else?
+
+75
+00:03:40.262 --> 00:03:44.706
+Yousef Amr: Just to flag, I'm away from the twenty-second of December to the
+
+76
+00:03:44.772 --> 00:03:48.475
+Yousef Amr: third of January, so if anything breaks over the holidays,
+
+77
+00:03:48.593 --> 00:03:50.074
+Yousef Amr: Dana is the contact.
+
+78
+00:03:51.692 --> 00:03:52.803
+Dana Issa: Yes, that's fine.
+
+79
+00:03:53.900 --> 00:03:54.270
+Nadia Saleh: Thanks.
+
+80
+00:03:54.449 --> 00:03:56.301
+Nadia Saleh: Same time next week then.
+
+81
+00:03:56.468 --> 00:03:57.208
+Nadia Saleh: Thanks, everyone.
